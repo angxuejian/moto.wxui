@@ -1,0 +1,21 @@
+<!--components/recorder/index.wxml-->
+
+<drawer-content mask-close='{{false}}' title='录音' bindclose='onCallbackClose' bindopen='onCallbackOpen' id='drawerMoto'>
+
+
+  <view class="timer-audio" slot='popupview'>
+    <view class="timer__title {{!isStart && timer ? 'timer-audio__stop--timer' : ''}}">{{timerName}}</view>
+
+    <view  class="audio__circle">
+      <view bindtap="control" class="circle-image">
+        <image src="/assets/audio{{isStart ? '-selected' : ''}}.png"></image>
+      </view>
+      <view bindtap="control" style="display: {{isStart ? 'block' : 'none' }}" class="circle-selected"></view>
+    </view>
+
+
+    <view hover-class='hover-font' bindtap="stop" style="{{!isStart && !timer ? 'height: 0px;' : ''}}" class="confirm">结束录制</view>
+  </view>
+
+
+</drawer-content>

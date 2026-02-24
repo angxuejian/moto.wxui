@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "mo-color-picker": "/components/colorPicker/index"
+  },
+  "navigationBarTitleText": "颜色选择器-ColorPicker"
+}

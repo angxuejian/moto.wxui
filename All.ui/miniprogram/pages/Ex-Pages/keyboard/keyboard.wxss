@@ -1,0 +1,49 @@
+/* pages/Ex-Pages/keyboard/keyboard.wxss */
+page {
+  padding-top: 10px;
+}
+.content-container {
+  width: 95%;
+  margin: 0 auto;
+  height: 0;
+  border-radius: 5px;
+  padding: 5px;
+  box-sizing: border-box;
+  transition: height 0.3s ease;
+  background-color: #fff;
+  /* border-bottom: 1px solid #000; */
+}
+
+.input-container {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  left: 0;
+  transition: bottom 0.2s ease;
+}
+.input-container__textarea {
+  width: 100%;
+}
+.input-container__textarea > textarea {
+  width: 95%;
+  margin: 0 auto;
+  border-radius: 5px;
+  background-color: #fff;
+  /* border: 1px solid #333; */
+  /* box-sizing: border-box; */
+  line-height: 20px;
+  min-height: 20px;  /* 1 行 */
+  max-height: 100px;  /* 5 行 = 20 * 5 */
+  overflow-y: auto;
+  padding: 5px 0px;
+}
+
+.input-container__placeholder {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: black;
+  color: #fff;
+}

@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "mo-nprogress": "/components/nprogress/index"
+  },
+  "navigationBarTitleText": "顶部加载-Nprogress"
+}

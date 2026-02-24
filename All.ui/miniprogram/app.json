@@ -1,0 +1,36 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/share/share",
+    "pages/Ex-Pages/removeBG/removeBG",
+    "pages/Ex-Pages/calendar/calendar",
+    "pages/Ex-Pages/waterfallsFlow/waterfallsFlow",
+    "pages/Ex-Pages/imgMode/imgMode",
+    "pages/Ex-Pages/touchlist/touchlist",
+    "pages/Ex-Pages/electronicSignature/electronicSignature",
+    "pages/Ex-Pages/drawImage/drawImage",
+    "pages/Ex-Pages/lottery/lottery",
+    "pages/Ex-Pages/lazyLoadimage/lazyLoadimage",
+    "pages/Ui-Pages/ui.colorPicker/ui.colorPicker",
+    "pages/Ui-Pages/ui.nprogress/ui.nprogress",
+    "pages/Ui-Pages/ui.datePicker/ui.datePicker",
+    "pages/Ui-Pages/ui.picker/ui.picker",
+    "pages/Ui-Pages/ui.switch/ui.switch",
+    "pages/Ui-Pages/ui.drawer/ui.drawer",
+    "pages/Ui-Pages/ui.recorder/ui.recorder",
+    "pages/Ui-Pages/ui.checkInDatePicker/ui.checkInDatePicker",
+    "pages/Ui-Pages/ui.timePicker/ui.timePicker",
+    "pages/Ex-Pages/myEnglish/myEnglish",
+    "pages/add/add",
+    "pages/Ex-Pages/keyboard/keyboard"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "MotoUI示例库",
+    "navigationBarTextStyle": "black"
+  },
+  "lazyCodeLoading": "requiredComponents",
+  "sitemapLocation": "sitemap.json",
+  "style": "v2"
+}

@@ -1,0 +1,13 @@
+/* components/nprogress/nprogress.wxss */
+
+.npr {
+  position: fixed;
+  z-index: 999999999;
+  top: 0;
+  left: 0;
+  width: 0;
+}
+.none {
+  width: 0;
+  opacity: 0;
+}

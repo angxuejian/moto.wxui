@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+    "mo-switch":"/components/switch/index"
+
+  },
+  "navigationBarTitleText": "开关选择器-Switch"
+}

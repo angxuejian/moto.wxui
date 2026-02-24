@@ -1,0 +1,18 @@
+/**app.wxss**/
+@import '/wxss/ui.preview.wxss';
+
+page {
+  background-color: #f5f5f5;
+}
+
+/* hover-class */
+.hover, .hover-image > view {
+  background-color: #dedede !important;
+}
+
+.hover-font {
+  color: #dedede !important;
+}
+
+/* 主题色 */
+/* #438EDB */

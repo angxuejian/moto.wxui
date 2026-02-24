@@ -1,0 +1,6 @@
+{
+  "component": true,
+  "usingComponents": {
+    "drawer-content": "/components/drawerContent/index"
+  }
+}

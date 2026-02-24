@@ -1,0 +1,121 @@
+/* components/drawer.moto/index.wxss */
+
+.drawer-moto__bc {
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 999998;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+.drawer-moto__bc-show {
+  visibility: visible;
+  opacity: 1;
+}
+
+.drawer-moto__bc-hide {
+  visibility: hidden;
+  opacity: 0;
+  transition: all 0.3s;
+}
+
+.drawer-moto__block {
+  width: 98%;
+  position: fixed;
+  bottom: 1%;
+  left: 1%;
+  background-color: #fff;
+  border-radius: 30px;
+  z-index: 999999;
+  padding: 15px 0;
+  box-sizing: border-box;
+}
+
+.drawer-moto__block-show {
+  animation: show 0.3s forwards;
+  opacity: 1;
+}
+@keyframes show {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0%);
+  }
+}
+
+.drawer-moto__block-hide {
+  animation: hide 0.3s forwards;
+}
+@keyframes hide {
+  from {
+    transform:  translateY(0%);
+  }
+  to {
+    transform:  translateY(110%);
+    display: none;
+    opacity: 0;
+  }
+}
+
+.drawer-moto__title {
+  width: 90%;
+  height: 30px;
+  font-size: 17px;
+  color: #333;
+  font-weight: 600;
+  line-height: 30px;
+  position: relative;
+  margin: 0 auto;
+  margin-bottom: 15px;
+}
+.drawer-moto__title-close {
+  position: absolute;
+  width: 23px;
+  height: 23px;
+  right: 0px;
+  top: calc((100% - 23px) / 2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #F3F3FD;
+  border-radius: 50%;
+}
+.drawer-moto__title-close image {
+  width: 18px;
+  height: 18px;
+}
+
+.drawer-moto__body {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.drawer-moto__btn {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 90%;
+  margin: 0 auto;
+  margin-top: 25px;
+}
+.cancel {
+  font-size: 16px;
+  color: #555;
+  font-weight: 400;
+  margin-right: 20px;
+}
+.confirm {
+  padding: 5px 15px;
+  background-color: #438EDB;
+  color: #fff;
+  border-radius: 3px;
+  font-size: 15px;
+}
+.hover{
+  box-shadow:0px 0px 10px #bbbec4 inset; 
+}
+.hover-font {
+  color: #dedede;
+}

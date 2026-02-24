@@ -1,0 +1,5 @@
+/* miniprogram/pages/UI-Pages/ui.picker/ui.picker.wxss */
+.view-class {
+  color: #333;
+  font-size: 15px;
+}

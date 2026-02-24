@@ -1,0 +1,16 @@
+<!--pages/UI-Pages/ui.timePicker/ui.timePicker.wxml-->
+<view>
+
+
+  <view class="item-btn">
+    <text>Change事件</text>
+    <view bindtap="timeOpen" hover-class="hover-font">打开</view>
+  </view>
+
+    <view class="item-btn">
+    <text>设置时间</text>
+    <view bindtap="setTimeOpen" hover-class="hover-font">打开</view>
+  </view>
+</view>
+
+<time-picker timestamp='{{timer}}' bindchange='onCallbackChange' id='timePicker'></time-picker>

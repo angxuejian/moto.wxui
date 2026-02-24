@@ -1,0 +1,21 @@
+<!--pages/Ex-Pages/keyboard/keyboard.wxml-->
+
+<scroll-view scroll-with-animation="{{true}}" scroll-y scroll-into-view="{{bottomId}}" style="height: calc(100vh - {{touchBarHeight}}px - {{contentContainerMarginBottom}}px - {{textareaHeight}}px - {{textareaContainerPadding}}px - {{keyboardHeight}}px - {{pagePaddingTop}}px);" class="content-container">
+
+  <view>pagePaddingTop: {{pagePaddingTop}}</view>
+  <view>touchBarHeight: {{touchBarHeight}}</view>
+  <view>keyboardHeight: {{keyboardHeight}}</view>
+  <view>textareaHeight: {{textareaHeight}}</view>
+  <view>textareaContainerPadding: {{textareaContainerPadding}}</view>
+  <view>contentContainerMarginBottom: {{contentContainerMarginBottom}}</view>
+</scroll-view>
+
+<view class="input-container" style="bottom: {{keyboardHeight}}px">
+  <!-- <view>sss</view> -->
+
+  <view class="input-container__textarea" style="padding: {{textareaContainerPadding / 2}}px 0;">
+    <textarea bindlinechange='onLineChangeCallback' focus="{{isFocus}}" adjust-position="{{false}}" adjust-keyboard-to="bottom" show-confirm-bar='{{false}}' maxlength='-1' auto-height confirm-type='send' placeholder="试 一 试 ~"></textarea>
+  </view>
+
+  <view  style="height: {{touchBarHeight}}px; transition: height 0.2s ease;"></view>
+</view>

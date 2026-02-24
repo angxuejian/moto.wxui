@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "side-box": "../../components/sideBox/sideBox"
+  },
+  "navigationStyle": "custom"
+}

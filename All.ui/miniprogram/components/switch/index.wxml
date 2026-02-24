@@ -1,0 +1,4 @@
+<!--components/switch/switch.wxml-->
+
+
+<view bindtap="changeSwitchBox" style="{{ checked ? 'background-color:' + color + ';border-color:' + color : ''}}" class="switch-box {{checked ? 'box-checked' : ''}}"></view>
